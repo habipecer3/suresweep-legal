@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sure Sweep — Support</title>
+<style>
+  :root { --bg:#E9ECEF; --card:#FAFBFC; --ink:#1F2933; --muted:#5C6874; --accent:#2F6FA8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12161A; --card:#1A2027; --ink:#E6EBF0; --muted:#9AA7B4; --accent:#5B9BD5; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:48px 20px; background:var(--bg); color:var(--ink);
+         font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:640px; margin:0 auto; }
+  h1 { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing:1px; font-size:26px; }
+  h2 { font-size:18px; margin-top:32px; }
+  .card { background:var(--card); border-radius:14px; padding:24px 26px; margin-top:24px; }
+  .muted { color:var(--muted); font-size:14px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Support</h1>
+  <p class="muted">Sure Sweep</p>
+
+  <div class="card">
+    <h2>Every board really is solvable</h2>
+    <p>Before a board is handed to you, a solver proves it can be finished by reasoning
+    alone. If you are stuck, the information you need is on the board — there is never a
+    coin flip. Try counting the mines left against the squares still closed.</p>
+
+    <h2>Flagging</h2>
+    <p>Switch the toggle at the bottom between Open and Flag, or press and hold a square
+    to do the opposite of the current mode.</p>
+
+    <h2>Opening several squares at once</h2>
+    <p>Tap a number that already has the right count of flags around it, and its remaining
+    neighbours open at once.</p>
+
+    <h2>My match disappeared</h2>
+    <p>An unfinished match is restored when you reopen the app. A finished one is not —
+    start a new game from the menu.</p>
+
+    <h2>Still need help?</h2>
+    <p><a href="mailto:habipecer3@gmail.com">habipecer3@gmail.com</a></p>
+  </div>
+</main>
+</body>
+</html>
